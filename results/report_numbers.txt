@@ -1,0 +1,23 @@
+== ch2 ==
+Confusion, impaired arm, firmware setup (% of windows):
+           ->Rest  ->Grasp  ->Extension
+Rest         91.8      0.6          7.6
+Grasp         5.5     77.9         16.5
+Extension    11.4     24.6         64.0
+LDA per patient: min 37, max 100, below 60%: 9 of 46
+ch2 - ch64, LDA zero-shot, impaired: -1.9 [-5.7; +1.9] (n=46)
+LinearSVM - LDA, balanced accuracy: +0.3 [-1.1; +1.6] (n=46)
+LinearSVM - LDA, Extension recall: +4.8 [+1.1; +8.2] (n=46)
+Firmware simulation on HEALTHY arms (43 people): Extension detected within 1 s 93%, assisting at rest 2.5% of the time
+
+== ch4 ==
+Confusion, impaired arm, firmware setup (% of windows):
+           ->Rest  ->Grasp  ->Extension
+Rest         93.5      1.0          5.5
+Grasp         4.4     77.3         18.3
+Extension    10.1     21.0         68.9
+LDA per patient: min 41, max 100, below 60%: 6 of 46
+ch4 - ch64, LDA zero-shot, impaired: -1.4 [-5.4; +2.7] (n=46)
+LinearSVM - LDA, balanced accuracy: +0.2 [-1.2; +1.6] (n=46)
+LinearSVM - LDA, Extension recall: +4.0 [+1.6; +6.6] (n=46)
+Firmware simulation on HEALTHY arms (43 people): Extension detected within 1 s 95%, assisting at rest 2.2% of the time

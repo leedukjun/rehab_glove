@@ -1,0 +1,20 @@
+[project]
+name = "rehab-glove-nckh"
+version = "0.1.0"
+description = "Offline PhysioMio sEMG research pipeline, ESP32-S3 Bounded Shared Control firmware skeleton, and diagnostic tools for a low-cost sensorimotor stroke rehabilitation glove."
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    "pyarrow>=15.0",
+    "pandas>=2.1",
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+    "tensorflow-cpu>=2.16",
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,7 @@
+cohort,channel_pair,n_paired_patients,ci_fw_ext_healthy_mean,ci_fw_ext_healthy_sd,ci_fw_ext_impaired_mean,ci_fw_ext_impaired_sd,ci_fw_ext_diff_imp_minus_hlt,wilcoxon_p_ci_fw_ext,antag_ratio_ext_healthy_mean,antag_ratio_ext_impaired_mean,wilcoxon_p_antag_ext,ci_fw_grasp_healthy_mean,ci_fw_grasp_impaired_mean
+fma_ext_1,4ch_cols_2_3_vs_15_16,10,0.65,0.2576,0.6425,0.2298,-0.0075,0.43164,0.3659,0.3569,0.55664,0.7404,0.6886
+fma_ext_1,2ch_col_3_vs_15,10,0.5812,0.31,0.6006,0.2439,0.0194,0.92188,0.3728,0.361,1.0,0.7176,0.6285
+fma_hand_30_80,4ch_cols_2_3_vs_15_16,21,0.6675,0.2298,0.6307,0.1869,-0.0368,0.51676,0.3842,0.3827,0.39258,0.7917,0.6735
+fma_hand_30_80,2ch_col_3_vs_15,21,0.6334,0.2686,0.594,0.2043,-0.0394,0.45237,0.4145,0.3709,0.45237,0.7464,0.6188
+all_48,4ch_cols_2_3_vs_15_16,48,0.5968,0.2265,0.5902,0.1911,-0.0065,0.62189,0.3744,0.3685,0.70305,0.787,0.7266
+all_48,2ch_col_3_vs_15,48,0.5841,0.2631,0.582,0.2074,-0.0021,0.98784,0.3765,0.3609,0.73347,0.7482,0.6914

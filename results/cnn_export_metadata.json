@@ -1,0 +1,35 @@
+{
+  "ch4": {
+    "n_channels": 4,
+    "total_params": 1635,
+    "macs": 58332,
+    "tflite_path": "results/tiny_emg_1dcnn_ch4_int8.tflite",
+    "size_bytes": 13104,
+    "size_kb": 12.8,
+    "fp32_params_kb": 6.39,
+    "est_tensor_arena_kb": 11.1,
+    "est_esp32s3_latency_esp_nn_ms": 1.27,
+    "est_esp32s3_latency_scalar_ms": 4.39,
+    "cv_protocol": "5-fold Stratified Subject-Grouped CV (0 subject overlap)",
+    "c_header": "firmware/include/tiny_emg_1dcnn_4ch_model_data.h",
+    "quant_size_bytes": 13104,
+    "quant_size_kb": 12.8,
+    "quant_input_scale": 0.03921568766236305,
+    "quant_input_zero_point": -1,
+    "quant_output_scale": 0.029930217191576958,
+    "quant_output_zero_point": 4
+  },
+  "ch2": {
+    "n_channels": 2,
+    "total_params": 1419,
+    "macs": 36732,
+    "tflite_path": "results/tiny_emg_1dcnn_ch2_int8.tflite",
+    "size_bytes": 12888,
+    "size_kb": 12.59,
+    "fp32_params_kb": 5.54,
+    "est_tensor_arena_kb": 10.7,
+    "est_esp32s3_latency_esp_nn_ms": 0.91,
+    "est_esp32s3_latency_scalar_ms": 2.95,
+    "cv_protocol": "5-fold Stratified Subject-Grouped CV (0 subject overlap)"
+  }
+}

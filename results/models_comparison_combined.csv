@@ -1,0 +1,97 @@
+cohort,channel_config,model,protocol,n_patients,bal_acc_mean,bal_acc_ci95_lo,bal_acc_ci95_hi,macro_f1_mean,ext_recall_mean,model_size_kb,macs_or_ops,est_esp32s3_latency_ms,footprint_note
+fma_ext_1,ch4,LDA,zero_shot_eval_rec2plus,10,83.53,72.1,92.45,81.35,81.24,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch4,LinearSVM,zero_shot_eval_rec2plus,10,82.94,71.96,91.56,80.55,76.03,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch4,RBF_SVM,zero_shot_eval_rec2plus,10,83.34,73.32,90.96,81.94,77.31,271.39,129396,9.182,3156 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_ext_1,ch4,RF,zero_shot_eval_rec2plus,10,81.84,70.92,90.61,79.77,74.65,479.76,500,0.105,"50 trees, 40926 total nodes (~12 B/node); latency estimated analytically"
+fma_ext_1,ch4,LDA,patient_norm_eval_rec2plus,10,85.04,76.82,92.12,83.58,76.89,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch4,LinearSVM,patient_norm_eval_rec2plus,10,84.25,73.69,93.4,82.83,78.88,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch4,RBF_SVM,patient_norm_eval_rec2plus,10,82.87,75.37,90.51,80.62,78.12,271.39,129396,9.182,3156 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_ext_1,ch4,RF,patient_norm_eval_rec2plus,10,80.86,71.46,89.64,78.88,78.93,479.76,500,0.105,"50 trees, 40926 total nodes (~12 B/node); latency estimated analytically"
+fma_ext_1,ch4,LDA,cal1_eval_rec2plus,10,78.78,59.71,92.37,77.79,73.81,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch4,LinearSVM,cal1_eval_rec2plus,10,88.2,78.24,96.0,86.81,76.48,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch4,RBF_SVM,cal1_eval_rec2plus,10,86.71,77.65,94.3,84.9,80.17,271.39,129396,9.182,3156 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_ext_1,ch4,RF,cal1_eval_rec2plus,10,83.85,74.17,91.65,81.28,82.97,479.76,500,0.105,"50 trees, 40926 total nodes (~12 B/node); latency estimated analytically"
+fma_ext_1,ch2,LDA,zero_shot_eval_rec2plus,10,83.17,71.5,92.15,81.2,79.82,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch2,LinearSVM,zero_shot_eval_rec2plus,10,82.81,71.6,91.34,80.57,75.15,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch2,RBF_SVM,zero_shot_eval_rec2plus,10,79.2,67.94,88.43,77.26,65.76,173.67,77763,6.325,3703 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_ext_1,ch2,RF,zero_shot_eval_rec2plus,10,78.01,66.43,87.84,75.61,64.75,541.67,500,0.105,"50 trees, 46216 total nodes (~12 B/node); latency estimated analytically"
+fma_ext_1,ch2,LDA,patient_norm_eval_rec2plus,10,81.51,70.29,91.25,79.79,66.82,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch2,LinearSVM,patient_norm_eval_rec2plus,10,81.27,70.59,90.66,79.43,70.77,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch2,RBF_SVM,patient_norm_eval_rec2plus,10,80.93,69.64,90.65,79.39,68.88,173.67,77763,6.325,3703 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_ext_1,ch2,RF,patient_norm_eval_rec2plus,10,80.86,70.24,90.18,79.66,70.53,541.67,500,0.105,"50 trees, 46216 total nodes (~12 B/node); latency estimated analytically"
+fma_ext_1,ch2,LDA,cal1_eval_rec2plus,10,78.97,63.42,92.3,77.1,77.09,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch2,LinearSVM,cal1_eval_rec2plus,10,82.04,70.43,92.49,80.0,68.8,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_ext_1,ch2,RBF_SVM,cal1_eval_rec2plus,10,83.01,73.54,91.75,81.3,71.02,173.67,77763,6.325,3703 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_ext_1,ch2,RF,cal1_eval_rec2plus,10,84.04,75.25,91.75,82.23,75.62,541.67,500,0.105,"50 trees, 46216 total nodes (~12 B/node); latency estimated analytically"
+fma_hand_30_80,ch4,LDA,zero_shot_eval_rec2plus,21,75.16,67.37,82.94,71.29,70.7,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch4,LinearSVM,zero_shot_eval_rec2plus,21,75.22,67.54,82.65,71.24,65.67,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch4,RBF_SVM,zero_shot_eval_rec2plus,21,76.33,69.03,83.48,73.13,65.13,271.39,129396,9.182,3156 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_hand_30_80,ch4,RF,zero_shot_eval_rec2plus,21,73.71,65.95,81.31,69.93,61.86,479.76,500,0.105,"50 trees, 40926 total nodes (~12 B/node); latency estimated analytically"
+fma_hand_30_80,ch4,LDA,patient_norm_eval_rec2plus,21,78.86,72.34,85.14,76.11,65.96,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch4,LinearSVM,patient_norm_eval_rec2plus,21,80.33,73.38,86.77,78.36,70.73,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch4,RBF_SVM,patient_norm_eval_rec2plus,21,75.63,67.98,82.29,72.81,71.56,271.39,129396,9.182,3156 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_hand_30_80,ch4,RF,patient_norm_eval_rec2plus,21,76.07,69.5,82.29,73.34,71.84,479.76,500,0.105,"50 trees, 40926 total nodes (~12 B/node); latency estimated analytically"
+fma_hand_30_80,ch4,LDA,cal1_eval_rec2plus,21,77.84,67.3,86.77,75.64,71.13,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch4,LinearSVM,cal1_eval_rec2plus,21,83.82,76.86,90.12,81.63,74.32,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch4,RBF_SVM,cal1_eval_rec2plus,21,81.54,74.53,87.84,78.61,76.08,271.39,129396,9.182,3156 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_hand_30_80,ch4,RF,cal1_eval_rec2plus,21,82.29,74.86,88.54,79.38,79.38,479.76,500,0.105,"50 trees, 40926 total nodes (~12 B/node); latency estimated analytically"
+fma_hand_30_80,ch2,LDA,zero_shot_eval_rec2plus,21,75.39,67.62,83.13,71.71,69.78,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch2,LinearSVM,zero_shot_eval_rec2plus,21,75.37,67.79,82.81,71.48,64.81,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch2,RBF_SVM,zero_shot_eval_rec2plus,21,75.39,67.89,82.53,72.23,60.99,173.67,77763,6.325,3703 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_hand_30_80,ch2,RF,zero_shot_eval_rec2plus,21,73.24,65.44,80.84,69.69,59.05,541.67,500,0.105,"50 trees, 46216 total nodes (~12 B/node); latency estimated analytically"
+fma_hand_30_80,ch2,LDA,patient_norm_eval_rec2plus,21,77.7,70.51,84.4,74.97,61.81,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch2,LinearSVM,patient_norm_eval_rec2plus,21,79.22,72.14,85.74,77.07,67.55,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch2,RBF_SVM,patient_norm_eval_rec2plus,21,75.35,67.63,82.66,73.14,67.49,173.67,77763,6.325,3703 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_hand_30_80,ch2,RF,patient_norm_eval_rec2plus,21,76.08,69.22,82.81,73.72,65.46,541.67,500,0.105,"50 trees, 46216 total nodes (~12 B/node); latency estimated analytically"
+fma_hand_30_80,ch2,LDA,cal1_eval_rec2plus,21,80.71,72.31,88.02,77.76,78.03,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch2,LinearSVM,cal1_eval_rec2plus,21,82.05,74.72,88.78,79.33,72.39,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+fma_hand_30_80,ch2,RBF_SVM,cal1_eval_rec2plus,21,80.17,71.09,87.63,78.13,73.23,173.67,77763,6.325,3703 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+fma_hand_30_80,ch2,RF,cal1_eval_rec2plus,21,82.33,74.93,88.68,79.89,77.04,541.67,500,0.105,"50 trees, 46216 total nodes (~12 B/node); latency estimated analytically"
+all_48,ch4,LDA,zero_shot_eval_rec2plus,46,76.68,70.93,82.12,72.77,71.12,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch4,LinearSVM,zero_shot_eval_rec2plus,46,76.79,71.18,82.24,72.97,67.37,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch4,RBF_SVM,zero_shot_eval_rec2plus,46,78.0,72.35,83.07,74.47,67.43,271.39,129396,9.182,3156 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+all_48,ch4,RF,zero_shot_eval_rec2plus,46,76.27,70.16,81.88,72.5,65.47,479.76,500,0.105,"50 trees, 40926 total nodes (~12 B/node); latency estimated analytically"
+all_48,ch4,LDA,patient_norm_eval_rec2plus,46,79.9,75.32,84.21,77.15,68.88,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch4,LinearSVM,patient_norm_eval_rec2plus,46,80.14,75.85,84.46,77.72,72.85,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch4,RBF_SVM,patient_norm_eval_rec2plus,46,77.22,72.15,82.05,74.5,72.53,271.39,129396,9.182,3156 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+all_48,ch4,RF,patient_norm_eval_rec2plus,46,78.94,74.47,83.26,76.46,74.1,479.76,500,0.105,"50 trees, 40926 total nodes (~12 B/node); latency estimated analytically"
+all_48,ch4,LDA,cal1_eval_rec2plus,46,78.12,71.74,84.23,75.51,72.28,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch4,LinearSVM,cal1_eval_rec2plus,46,84.15,80.16,88.19,81.68,76.46,0.402,60,0.034,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch4,RBF_SVM,cal1_eval_rec2plus,46,81.76,77.13,86.12,78.86,79.17,271.39,129396,9.182,3156 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+all_48,ch4,RF,cal1_eval_rec2plus,46,82.74,77.96,87.21,80.38,79.21,479.76,500,0.105,"50 trees, 40926 total nodes (~12 B/node); latency estimated analytically"
+all_48,ch2,LDA,zero_shot_eval_rec2plus,46,76.18,70.7,81.35,72.6,69.43,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch2,LinearSVM,zero_shot_eval_rec2plus,46,76.69,71.27,81.73,73.17,65.76,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch2,RBF_SVM,zero_shot_eval_rec2plus,46,75.46,69.83,80.84,71.8,61.71,173.67,77763,6.325,3703 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+all_48,ch2,RF,zero_shot_eval_rec2plus,46,73.99,68.42,79.21,70.03,61.02,541.67,500,0.105,"50 trees, 46216 total nodes (~12 B/node); latency estimated analytically"
+all_48,ch2,LDA,patient_norm_eval_rec2plus,46,77.9,72.95,82.7,75.11,64.01,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch2,LinearSVM,patient_norm_eval_rec2plus,46,78.18,73.54,82.85,75.58,68.76,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch2,RBF_SVM,patient_norm_eval_rec2plus,46,75.29,70.25,80.23,72.6,67.41,173.67,77763,6.325,3703 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+all_48,ch2,RF,patient_norm_eval_rec2plus,46,76.91,72.16,81.66,74.58,65.82,541.67,500,0.105,"50 trees, 46216 total nodes (~12 B/node); latency estimated analytically"
+all_48,ch2,LDA,cal1_eval_rec2plus,46,80.02,74.77,85.2,77.12,73.79,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch2,LinearSVM,cal1_eval_rec2plus,46,80.81,76.27,85.28,78.29,70.6,0.207,30,0.032,Exact float32 W+b+scaler; latency estimated analytically (not measured on board)
+all_48,ch2,RBF_SVM,cal1_eval_rec2plus,46,79.49,74.13,84.47,77.03,74.83,173.67,77763,6.325,3703 support vectors (float32); high Flash/RAM for MCU; latency estimated analytically
+all_48,ch2,RF,cal1_eval_rec2plus,46,79.97,74.63,85.14,77.84,73.01,541.67,500,0.105,"50 trees, 46216 total nodes (~12 B/node); latency estimated analytically"
+fma_ext_1,ch4,TinyCNN_fp32,zero_shot_eval_rec2plus,10,80.0,67.93,90.31,77.6,72.65,6.39,58332,4.39,FP32 weights only (1635 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+fma_ext_1,ch4,TinyCNN_int8_TFLM,zero_shot_eval_rec2plus,10,80.02,67.99,90.45,77.66,72.1,12.8,58332,1.27,"Actual int8 .tflite=12.8 KB, Arena~11.1 KB, ESP32-S3 latency EST 1.27-4.39 ms (analytical)"
+fma_ext_1,ch4,TinyCNN_fp32,cal1_eval_rec2plus,10,77.94,65.24,89.88,74.54,80.58,6.39,58332,4.39,FP32 weights only (1635 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+fma_ext_1,ch4,TinyCNN_int8_TFLM,cal1_eval_rec2plus,10,77.89,65.18,89.84,74.43,80.45,12.8,58332,1.27,"Actual int8 .tflite=12.8 KB, Arena~11.1 KB, ESP32-S3 latency EST 1.27-4.39 ms (analytical)"
+fma_ext_1,ch2,TinyCNN_fp32,zero_shot_eval_rec2plus,10,83.65,74.81,90.52,82.26,70.73,5.54,36732,2.95,FP32 weights only (1419 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+fma_ext_1,ch2,TinyCNN_int8_TFLM,zero_shot_eval_rec2plus,10,83.57,74.77,90.41,82.21,70.12,12.59,36732,0.91,"Actual int8 .tflite=12.59 KB, Arena~10.7 KB, ESP32-S3 latency EST 0.91-2.95 ms (analytical)"
+fma_ext_1,ch2,TinyCNN_fp32,cal1_eval_rec2plus,10,77.12,65.32,87.28,72.79,79.18,5.54,36732,2.95,FP32 weights only (1419 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+fma_ext_1,ch2,TinyCNN_int8_TFLM,cal1_eval_rec2plus,10,77.07,65.26,87.26,72.74,78.88,12.59,36732,0.91,"Actual int8 .tflite=12.59 KB, Arena~10.7 KB, ESP32-S3 latency EST 0.91-2.95 ms (analytical)"
+fma_hand_30_80,ch4,TinyCNN_fp32,zero_shot_eval_rec2plus,21,77.36,69.81,84.3,74.18,66.87,6.39,58332,4.39,FP32 weights only (1635 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+fma_hand_30_80,ch4,TinyCNN_int8_TFLM,zero_shot_eval_rec2plus,21,77.08,69.6,83.97,73.89,66.28,12.8,58332,1.27,"Actual int8 .tflite=12.8 KB, Arena~11.1 KB, ESP32-S3 latency EST 1.27-4.39 ms (analytical)"
+fma_hand_30_80,ch4,TinyCNN_fp32,cal1_eval_rec2plus,21,76.29,67.75,84.24,72.51,76.71,6.39,58332,4.39,FP32 weights only (1635 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+fma_hand_30_80,ch4,TinyCNN_int8_TFLM,cal1_eval_rec2plus,21,76.3,67.75,84.29,72.48,76.58,12.8,58332,1.27,"Actual int8 .tflite=12.8 KB, Arena~11.1 KB, ESP32-S3 latency EST 1.27-4.39 ms (analytical)"
+fma_hand_30_80,ch2,TinyCNN_fp32,zero_shot_eval_rec2plus,21,79.9,73.92,85.11,77.35,63.08,5.54,36732,2.95,FP32 weights only (1419 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+fma_hand_30_80,ch2,TinyCNN_int8_TFLM,zero_shot_eval_rec2plus,21,79.44,73.07,84.96,76.81,62.33,12.59,36732,0.91,"Actual int8 .tflite=12.59 KB, Arena~10.7 KB, ESP32-S3 latency EST 0.91-2.95 ms (analytical)"
+fma_hand_30_80,ch2,TinyCNN_fp32,cal1_eval_rec2plus,21,75.44,68.31,82.77,71.46,77.36,5.54,36732,2.95,FP32 weights only (1419 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+fma_hand_30_80,ch2,TinyCNN_int8_TFLM,cal1_eval_rec2plus,21,75.62,68.52,82.91,71.69,77.12,12.59,36732,0.91,"Actual int8 .tflite=12.59 KB, Arena~10.7 KB, ESP32-S3 latency EST 0.91-2.95 ms (analytical)"
+all_48,ch4,TinyCNN_fp32,zero_shot_eval_rec2plus,46,76.43,71.13,81.58,72.8,65.13,6.39,58332,4.39,FP32 weights only (1635 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+all_48,ch4,TinyCNN_int8_TFLM,zero_shot_eval_rec2plus,46,76.32,71.0,81.41,72.68,64.46,12.8,58332,1.27,"Actual int8 .tflite=12.8 KB, Arena~11.1 KB, ESP32-S3 latency EST 1.27-4.39 ms (analytical)"
+all_48,ch4,TinyCNN_fp32,cal1_eval_rec2plus,46,78.31,73.0,83.26,74.47,78.53,6.39,58332,4.39,FP32 weights only (1635 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+all_48,ch4,TinyCNN_int8_TFLM,cal1_eval_rec2plus,46,78.32,72.99,83.29,74.44,78.37,12.8,58332,1.27,"Actual int8 .tflite=12.8 KB, Arena~11.1 KB, ESP32-S3 latency EST 1.27-4.39 ms (analytical)"
+all_48,ch2,TinyCNN_fp32,zero_shot_eval_rec2plus,46,78.34,73.09,82.89,75.37,64.88,5.54,36732,2.95,FP32 weights only (1419 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+all_48,ch2,TinyCNN_int8_TFLM,zero_shot_eval_rec2plus,46,78.15,72.85,82.74,75.15,64.21,12.59,36732,0.91,"Actual int8 .tflite=12.59 KB, Arena~10.7 KB, ESP32-S3 latency EST 0.91-2.95 ms (analytical)"
+all_48,ch2,TinyCNN_fp32,cal1_eval_rec2plus,46,76.28,71.58,80.87,71.98,75.43,5.54,36732,2.95,FP32 weights only (1419 params); 5-fold Stratified Subject-Grouped CV (0 subject overlap)
+all_48,ch2,TinyCNN_int8_TFLM,cal1_eval_rec2plus,46,76.26,71.47,80.81,71.98,74.99,12.59,36732,0.91,"Actual int8 .tflite=12.59 KB, Arena~10.7 KB, ESP32-S3 latency EST 0.91-2.95 ms (analytical)"

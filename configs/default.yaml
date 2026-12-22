@@ -1,0 +1,74 @@
+# Cấu hình tập trung cho đề tài găng tay phục hồi cảm giác - vận động (FMA tay proxy trung bình)
+dataset:
+  # Đường dẫn tương đối được tính từ thư mục gốc của repo (xem research/cohort.py: load_config)
+  physiomio_root: "../physiomio/data"
+  metadata_csv: "../physiomio/data/metadata.csv"
+  target_fs_hz: 1000
+  # Cột 15 (1-indexed) nằm trên xương trụ sau khi lật gương tay phải (col -> 17 - col)
+  mirror_right_arm: true
+
+classes:
+  # 3 lớp chính cho điều khiển găng tay
+  target_movements:
+    Rest: 0
+    MassFlexion: 1     # Grasp / Nắm
+    MassExtension: 2   # Extension / Duỗi mở tay
+
+cohort:
+  # PhysioMio không có tổng điểm FMA-UE (0-66); chỉ có điểm FMA (0/1/2) cho 15 động tác tay (tối đa 30 điểm).
+  # Định nghĩa proxy "FMA tay trung bình" minh bạch dựa trên phiên đầu tiên của tay liệt.
+  moderate_pct_min: 30.0
+  moderate_pct_max: 80.0
+
+signal_processing:
+  bandpass_low_hz: 20.0
+  bandpass_high_hz: 450.0
+  bandpass_order: 4          # butter(4, bandpass) = 4 biquad, tức bậc 8 tổng cộng
+  notch_freq_hz: 50.0
+  notch_q: 30.0
+  skip_transient_sec: 0.25   # Bỏ 0.25 s đầu mỗi đoạn để tránh quá độ bộ lọc nhân quả
+  window_ms: 200             # 200 mẫu ở 1000 Hz
+  step_ms: 50                # 50 mẫu ở 1000 Hz (bước trượt 50 ms)
+  # Vùng chết cố định cho ZC/SSC (mV quy về đầu vào) = 5 µV, khoảng 6 LSB của ADC 12 bit sau khuếch đại 1000x.
+  # Chọn trước theo phần cứng, KHÔNG dò theo độ chính xác. Giá trị này được xuất thẳng vào lda_weights_*.h.
+  zc_ssc_threshold: 0.005
+
+channels:
+  # Lưới 4x16 (1-indexed: hàng 1..4 dọc cẳng tay, cột 1..16 quanh chu vi cẳng tay, cột 15 = xương trụ).
+  # Cặp lưỡng cực (bipolar) dọc sợi cơ = hàng 1 - hàng 3 (0-indexed: row 0 - row 2),
+  # mô phỏng khoảng cách điện cực ~20 mm như cặp điện cực dán / khô trên module EMG analog.
+  bipolar_row_pos_0idx: 0
+  bipolar_row_neg_0idx: 2
+  # Cột giải phẫu (1-indexed, sau lật gương) từ bản đồ biên độ RMS tay lành & tay liệt:
+  # - Vùng cơ gấp (FDS/FCR - flexor compartment): cột 2, 3 (đỉnh biên độ khi MassFlexion)
+  # - Vùng cơ duỗi (EDC - extensor compartment): cột 15, 16 (tỷ lệ Extension/Grasp cao nhất)
+  # Giới hạn: bản đồ này tính trên cả 48 bệnh nhân, gồm cả người test, nên kết quả ch4/ch2 lạc quan nhẹ.
+  configs:
+    # ch64 (64 kênh đơn cực trừ trung bình chung) dùng cả lưới nên không cần khai báo cột.
+    ch16:
+      cols_1idx: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+    ch8:
+      cols_1idx: [1, 3, 5, 7, 9, 11, 13, 15]
+    ch4:
+      cols_1idx: [2, 3, 15, 16]
+      flexor_cols_1idx: [2, 3]
+      extensor_cols_1idx: [15, 16]
+    ch2:
+      cols_1idx: [3, 15]
+      flexor_cols_1idx: [3]
+      extensor_cols_1idx: [15]
+
+evaluation:
+  random_seed: 42
+
+cnn_tflite:
+  max_model_size_kb: 50.0
+  epochs: 12
+  batch_size: 256
+  learning_rate: 0.0025
+  finetune_epochs: 10
+  finetune_lr: 0.001
+
+output:
+  cache_dir: "results/cache"
+  results_dir: "results"

@@ -1,0 +1,5 @@
+channel,wet_agcl_snr_db,dry_snr_db,delta_snr_dry_minus_wet_db,wet_rest_rms_uv,dry_rest_rms_uv,wet_50hz_ratio_pct,dry_50hz_ratio_pct,wet_drift_pct,dry_drift_pct,data_source
+ch0,15.85,9.35,-6.5,11.66,23.89,11.34,55.18,0.71,8.28,SYNTHETIC_DEMO_ONLY
+ch1,16.01,9.44,-6.57,11.38,23.83,10.79,53.62,0.74,8.31,SYNTHETIC_DEMO_ONLY
+ch2,15.99,9.04,-6.95,11.61,24.52,11.96,56.46,0.72,8.36,SYNTHETIC_DEMO_ONLY
+ch3,15.9,9.41,-6.49,11.41,23.98,13.33,55.72,0.73,8.46,SYNTHETIC_DEMO_ONLY

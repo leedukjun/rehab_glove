@@ -1,0 +1,47 @@
+{
+  "tag": "self_test_mock",
+  "fs_hz": 1000.0,
+  "n_samples": 4000,
+  "channels": {
+    "ch0": {
+      "raw_rms_uv": 76.7,
+      "raw_50hz_ratio_pct": 44.38,
+      "raw_50hz_peak_db": 23.42,
+      "raw_drift_pct": 1.71,
+      "raw_status": "FAIL_HEAVY_50HZ",
+      "filtered_rms_uv": 57.26,
+      "filtered_50hz_ratio_pct": 0.9,
+      "filtered_status": "PASS"
+    },
+    "ch1": {
+      "raw_rms_uv": 76.6,
+      "raw_50hz_ratio_pct": 38.06,
+      "raw_50hz_peak_db": 24.07,
+      "raw_drift_pct": 1.71,
+      "raw_status": "FAIL_HEAVY_50HZ",
+      "filtered_rms_uv": 60.37,
+      "filtered_50hz_ratio_pct": 1.42,
+      "filtered_status": "PASS"
+    },
+    "ch2": {
+      "raw_rms_uv": 79.14,
+      "raw_50hz_ratio_pct": 47.14,
+      "raw_50hz_peak_db": 22.74,
+      "raw_drift_pct": 1.76,
+      "raw_status": "FAIL_HEAVY_50HZ",
+      "filtered_rms_uv": 60.01,
+      "filtered_50hz_ratio_pct": 2.24,
+      "filtered_status": "PASS"
+    },
+    "ch3": {
+      "raw_rms_uv": 77.73,
+      "raw_50hz_ratio_pct": 45.6,
+      "raw_50hz_peak_db": 24.46,
+      "raw_drift_pct": 1.92,
+      "raw_status": "FAIL_HEAVY_50HZ",
+      "filtered_rms_uv": 59.78,
+      "filtered_50hz_ratio_pct": 1.29,
+      "filtered_status": "PASS"
+    }
+  }
+}

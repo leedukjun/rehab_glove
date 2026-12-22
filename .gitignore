@@ -1,0 +1,12 @@
+# PhysioMio DUA: patient-level signals and demographics must not be redistributed
+results/cache/
+results/cohort_summary.csv
+.venv/
+__pycache__/
+.pytest_cache/
+.pio/
+firmware/include/secrets.h
+# Recordings of real people
+results/diagnostics/packets_*.jsonl
+results/diagnostics/recording_*.csv
+results/diagnostics/telemetry_*.csv
