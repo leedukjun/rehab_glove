@@ -201,13 +201,13 @@ CI tính từ hai vị trí này chưa phân biệt được tay liệt với ta
 
 - **Một lần thử mỗi động tác:** mỗi lượt ghi chỉ có một đoạn giữ khoảng 4 giây cho mỗi lớp. Các cửa sổ 200 ms trong đoạn chồng lấn 75%, nên cỡ mẫu thật là số bệnh nhân, không phải số cửa sổ.
 - **Thứ tự cố định:** cả 329 lượt ghi có cùng thứ tự động tác (Nghỉ đứng đầu, Nắm thứ 2, Mở thứ 12). Không tách được ý định khỏi thời điểm đo, ví dụ mỏi cơ hay điện cực trôi. Khi tự thu dữ liệu phải xáo thứ tự.
-- **Cùng ngày đo:** lượt 1 và lượt 2 cùng ngày ở 43/43 tay lành và 38/46 tay liệt. Kết quả Cal-1 phần lớn chưa đo ảnh hưởng của việc đeo lại điện cực sang ngày khác.
+- **Cùng ngày đo:** lượt 1 và lượt 2 cùng ngày ở 43/43 tay lành và 38/46 tay liệt. Vì vậy kết quả hiệu chuẩn của tay lành chưa đo ảnh hưởng của việc đeo lại điện cực sang ngày khác. Với tay liệt, phần lớn các lượt chấm là khác ngày; so sánh cùng ngày và khác ngày có trong `results/report_numbers.txt`.
 - **Không có lúc chuyển động tác:** dữ liệu chỉ có đoạn giữ ổn định. Khi dùng thật độ chính xác có thể thấp hơn.
 - **Chọn cột kênh trên toàn bộ 48 bệnh nhân:** vị trí ch4 và ch2 lấy từ bản đồ biên độ gồm cả người test, nên hai cấu hình này lạc quan nhẹ.
 - **Phần cứng khác:** PhysioMio dùng điện cực và bộ khuếch đại khác SEN0240. Chưa có số nào ở đây đo trên găng thật.
 
 ## 7. Nguồn dữ liệu
 
-Ilg J., Oldemeier A.C.R., Fieweger M., Deuschel L., Rieckmann P., Young P., Krause S., Lueth T.C. *PhysioMio: A Longitudinal HD-sEMG Dataset for Stroke Rehabilitation Research.* Scientific Data 13 (2026). https://www.nature.com/articles/s41597-026-06557-0
+Ilg J., Oldemeier A.C.R., Fieweger M., Deuschel L., Rieckmann P., Young P., Krause S., Lueth T.C. *PhysioMio: bilateral and longitudinal HD-sEMG dataset of 16 hand gestures from 48 stroke patients.* Scientific Data 13 (2026). https://www.nature.com/articles/s41597-026-06557-0
 
 Dữ liệu dùng theo PhysioMio Data Use Agreement: nghiên cứu phải có chấp thuận của hội đồng đạo đức, không phân phối lại dữ liệu, trích dẫn nguồn, và xóa bản sao khi kết thúc đề tài.

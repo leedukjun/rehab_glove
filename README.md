@@ -126,4 +126,4 @@ Xem danh sách đầy đủ tại [protocols/hardware_clinical_todo.md](protocol
 
 ## Trích dẫn dữ liệu
 
-Ilg J., Oldemeier A.C.R., Fieweger M., Deuschel L., Rieckmann P., Young P., Krause S., Lueth T.C. *PhysioMio: A Longitudinal HD-sEMG Dataset for Stroke Rehabilitation Research.* Scientific Data 13 (2026). <https://www.nature.com/articles/s41597-026-06557-0>
+Ilg J., Oldemeier A.C.R., Fieweger M., Deuschel L., Rieckmann P., Young P., Krause S., Lueth T.C. *PhysioMio: bilateral and longitudinal HD-sEMG dataset of 16 hand gestures from 48 stroke patients.* Scientific Data 13 (2026). <https://www.nature.com/articles/s41597-026-06557-0>
